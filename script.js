@@ -3,7 +3,7 @@ const btn = document.getElementById('celebrate');
 const title = document.getElementById('title');
 
 btn.addEventListener('click', () => {
-  title.textContent = '🎉 สุขสันต์วันเกิดนะ 🎂';
+  title.textContent = '🎉 Happy Birthday 🎂';
   burst(90);
   playMelody();
 });
@@ -55,3 +55,4 @@ function playMelody() {
     console.warn('Audio not available', e);
   }
 }
+
